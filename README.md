@@ -65,7 +65,7 @@ Besides the default `WHATSAPP-BAILEYS` connection (WhatsApp Web protocol), Evolu
 
 **Resources and plans**
 
-Measured on Railway: see the numbers in the template repository (TEMPLATE.md). One instance fits in Trial (1 GB per service) and Free (0.5 GB per service); each connected number adds memory, so plan more for many instances.
+Measured on Railway: Evolution API about 0.12 GB idle and 0.28 GB while an instance generates QR codes, Postgres 0.06-0.12 GB, Redis 0.03 GB. It runs on the Free plan (0.5 GB per service; tested) and on Trial (1 GB). Each connected number adds memory, so plan more for many instances.
 
 **Scaling and upgrades**
 
