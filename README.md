@@ -1,5 +1,7 @@
 # Deploy and Host Evolution API with Railway
 
+[![Deploy on Railway](https://railway.com/button.svg)](https://railway.com/deploy/evolution-api-v237-whatsapp-api-postgres?referralCode=20H68q)
+
 Evolution API is an open-source REST API for WhatsApp: connect a number by QR code, send and receive messages, manage groups and contacts, and push events to webhooks, n8n, Chatwoot or Typebot. This template runs Evolution API 2.3.7 with Postgres, Redis, the built-in Manager UI and a generated API key.
 
 > This template runs Evolution API (evolution-foundation/evolution-api). Evolution API is licensed under Apache-2.0 with additional conditions (see License below). This is a community template, not affiliated with Evolution Foundation, Meta or WhatsApp.
