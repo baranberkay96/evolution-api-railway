@@ -1,10 +1,10 @@
-# Evolution API v2.3.7 WhatsApp API (Postgres + Redis): Railway template spec
+# Evolution API WhatsApp API (Postgres + Redis): Railway template spec
 
 ## Listing
 
 | Field | Value |
 |---|---|
-| Name | **Evolution API v2.3.7 WhatsApp API (Postgres + Redis)** (52 chars; carries the pinned version) |
+| Name | **Evolution API WhatsApp API (Postgres + Redis)** (52 chars; carries the pinned version) |
 | Description | Self-hosted WhatsApp REST API with Manager UI, webhooks and API-key auth. (73 chars) |
 | Category | Automation |
 | Tags | evolution-api, whatsapp, whatsapp-api, baileys, chatbot, n8n, chatwoot, typebot, webhooks, messaging |

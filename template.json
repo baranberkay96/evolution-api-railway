@@ -1,5 +1,5 @@
 {
-  "name": "Evolution API v2.3.7 WhatsApp API (Postgres + Redis)",
+  "name": "Evolution API WhatsApp API (Postgres + Redis)",
   "description": "Self-hosted WhatsApp REST API with Manager UI, webhooks and API-key auth.",
   "category": "Automation",
   "tags": [
@@ -344,5 +344,6 @@
       }
     }
   },
-  "buckets": []
+  "buckets": [],
+  "idSeed": "Evolution API v2.3.7 WhatsApp API (Postgres + Redis)"
 }
